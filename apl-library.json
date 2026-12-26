@@ -1,20 +1,21 @@
 {
- "name": "gs_madrona",
- "package": "gs-madrona",
- "version": "1.0.0",
- "title": "مكتبة gs_madrona للغة APL",
- "description": "مكتبة gs_madrona للغة APL. كلمات عربية للغة APL تلف حزمة gs_madrona.",
- "entry": "gs_madrona_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "gs-madrona"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "gs_madrona"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-gs_madrona"
+  "name": "gs_madrona",
+  "package": "gs-madrona",
+  "version": "1.0.0",
+  "title": "مكتبة gs_madrona للغة APL",
+  "description": "مكتبة gs_madrona للغة APL. كلمات عربية للغة APL تلف حزمة gs_madrona. Needs torch (~2 GB); its metadata declares only the two nvidia CUDA runtime packages.",
+  "entry": "gs_madrona_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gs-madrona",
+    "torch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gs_madrona"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gs_madrona"
 }
