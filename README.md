@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة gs_madrona للغة APL
 
 مكتبة gs_madrona للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gs_madrona`.
